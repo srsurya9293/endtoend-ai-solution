@@ -1,0 +1,11 @@
+RIVERSIDE CAMPUS LIBRARY: BORROWING AND FINES (sample document)
+
+Loan limit: a student can borrow up to 6 books at a time. The loan period is 14 days.
+
+Renewals: a book can be renewed twice, for 7 days each time, if no one else has reserved it. Renewals are done at the desk or on the library website.
+
+Late fines: the fine is Rs 5 per day for each overdue book. The fine for one book is never more than Rs 200.
+
+Lost books: if a book is lost, the borrower pays the replacement cost of the book plus Rs 100 for handling.
+
+Reference books and past exam papers cannot be taken out of the library.

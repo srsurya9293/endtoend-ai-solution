@@ -1,0 +1,11 @@
+RIVERSIDE CAMPUS LIBRARY: STUDY ROOMS (sample document)
+
+Booking: study rooms can be booked up to 7 days in advance, for at most 2 hours per student per day.
+
+Group size: a room is for groups of 3 to 6 students. Single students use the open reading areas.
+
+No-shows: if nobody arrives within 15 minutes of the start time, the booking is cancelled and the room is released.
+
+Equipment: rooms 2 and 4 have a projector. Bring your own cable. All rooms have whiteboards, and markers are available at the desk.
+
+Rules: rooms must be left tidy. Booking a room for someone else and not using it can lead to a one-week booking ban.
